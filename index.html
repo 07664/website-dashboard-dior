@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+    <title>dashboard</title>
+</head>
+<body>
+    <aside class="sidebar">
+         <div class="logo"> DIOR <span>Store</span> </div>
+         <ul class="sidebar-menu"> <li class="active"> 
+         <li><a href="#">🏠 Dashboard</a></li>
+         <li><a href="#produk">🛍️ Produk</a></li>
+         <li><a href="#">📦 Pesanan</a></li> 
+         <li><a href="#">👥 Pelanggan</a></li>
+         <li><a href="#">💰 Penjualan</a></li>
+         <li><a href="#">⚙️ Pengaturan</a></li> 
+        </ul> 
+        <div class="logout"> <a href="#">🚪 Logout</a>
+     </div> 
+    </aside>
+
+    <main class="main-content"></main>
+
+    <header class="topbar"> 
+    <div> 
+        <h1>Dashboard</h1> 
+        <p>Selamat datang kembali di DIOR Store</p>
+    </div>
+
+    <div class="admin">
+         <div class="admin-avatar">A</div>
+         <div> <strong>Admin</strong> 
+         <small>Administrator</small> 
+    </div>
+  </div> 
+ </header>
+
+ <section class="stats"> 
+    <div class="stat-card">
+    <div class="stat-icon">🛍️</div> 
+        <div> 
+         <p>Total Produk</p> 
+            <h2>77</h2> 
+            <span>Produk tersedia</span>
+        </div> 
+    </div> 
+
+    <div class="stat-card">
+         <div class="stat-icon">📦</div> 
+         <div> <p>Total Pesanan</p> 
+            <h2>500</h2> <span>Pesanan bulan ini</span> 
+        </div> 
+    </div> 
+
+    <div class="stat-card"> 
+        <div class="stat-icon">👥</div> 
+        <div> <p>Pelanggan</p> 
+            <h2>1.500</h2> 
+            <span>Pelanggan aktif</span> 
+        </div> 
+    </div> 
+    
+    <div class="stat-card"> 
+        <div class="stat-icon">💰</div> 
+        <div> <p>Total Penjualan</p> 
+            <h2>Rp 500 Jt</h2> 
+            <span>Bulan ini</span> 
+        </div> 
+    </div> 
+</section>
+
+<section class="product-section" id="produk"> 
+    <div class="section-header"> 
+        <div>
+             <h2>Produk DIOR</h2> 
+             <p>Kelola produk yang tersedia di toko</p>
+         </div> 
+        <button class="add-product"> + Tambah Produk </button>
+    </div>
+
+<div class="produk-tools">
+    <input
+     type="text"
+     placeholder="Cari Produk"
+    >
+
+    <select>
+        <option>Semua Katergori</option>
+        <option>Dress</option>
+        <option>Sepatu</option>
+        <option>Parfum</option>
+        <option>tas</option>
+        <option>make up</option>
+    </select>
+</div>
+
+<div class="produk-grid">
+    <div class="produk-card">
+        <div class="produk-image">
+            <img src="gaun.jpg" alt="dress">
+            <span class="stock"> Stock 15</span>
+        </div>
+
+        <div class="product-info">
+             <span class="category">Dress</span>
+              <h3>Gaun Dress Dior</h3>
+            <p>Tampil modis, elegan, dan berkelas setiap hari
+               dengan pakaian dari high-end brand.
+            </p>
+        </div>
+
+        <div class="product-bottom"> 
+            <strong>Rp.19.200.000</strong> 
+            <del>Rp.24.000.000</del>
+            <button>Detail</button>
+         </div> 
+    </div>
+</div>
+
+<div class="produk-grid">
+    <div class="produk-card">
+        <div class="produk-image">
+            <img src="Sneakers Dior b23.jpg" alt="dress">
+            <span class="stock"> Stock 12</span>
+        </div>
+
+        <div class="product-info">
+             <span class="category">Sepatu Dior</span>
+             <h3>Dior B23</h3>
+            <p>
+                Kemewahan sejati ada pada setiap langkah yang kita ambil.
+             </p>
+        </div>
+
+        <div class="product-bottom"> 
+            <strong>Rp19.550.000</strong> 
+            <del>Rp23.000.000</del>
+            <button>Detail</button>
+         </div> 
+    </div>
+</div>
+
+<div class="produk-grid">
+    <div class="produk-card">
+        <div class="produk-image">
+            <img src="bag saddle.jpg" alt="dress">
+            <span class="stock"> Stock 10</span>
+        </div>
+
+        <div class="product-info">
+             <span class="category">Tas Dior</span>
+             <h3>Dior Saddle</h3>
+            <p>
+                Keanggunan abadi dalam satu genggaman bersama Dior.
+             </p>
+        </div>
+
+        <div class="product-bottom"> 
+            <strong>Rp87.000.000</strong> 
+            <del></del>
+            <button>Detail</button>
+         </div> 
+    </div>
+</div>
+
+<div class="produk-grid">
+    <div class="produk-card">
+        <div class="produk-image">
+            <img src="miss dior.jpg" alt="dress">
+            <span class="stock"> Stock 20</span>
+        </div>
+
+        <div class="product-info">
+             <span class="category">Parfum Dior</span>
+             <h3>Miss Dior Eau de Parfum</h3>
+            <p>
+                wewangian sebagai bentuk kemewahan, kepribadian, dan kenangan yang abadi.
+             </p>
+        </div>
+
+        <div class="product-bottom"> 
+            <strong>RpRp3.720.000</strong> 
+            <del>Rp.12.000.000</del>
+            <button>Detail</button>
+         </div> 
+    </div>
+</div>
+
+<div class="produk-grid">
+    <div class="produk-card">
+        <div class="produk-image">
+            <img src="Dior Makeup (1).jpg" alt="dress">
+            <span class="stock"> Stock 20</span>
+        </div>
+
+        <div class="product-info">
+             <span class="category">Make Up Dior</span>
+             <h3>Make Up Dior</h3>
+            <p>
+                Make Up flawless dan lebih mewah
+             </p>
+        </div>
+
+        <div class="product-bottom"> 
+            <strong>RpRp8.500.000</strong> 
+            <del></del>
+            <button>Detail</button>
+         </div> 
+    </div>
+</div>
+
+
+</body>
+</html>

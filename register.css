@@ -1,0 +1,571 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Arial", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: #080808;
+    color: #fff;
+}
+
+
+/* =====================================================
+   AUTH PAGE
+===================================================== */
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+}
+
+
+/* =====================================================
+   BRAND SECTION
+===================================================== */
+
+.auth-brand {
+    width: 50%;
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 60px;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.72),
+            rgba(0, 0, 0, 0.82)
+        ),
+        #111;
+
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* Dekorasi lingkaran */
+
+.auth-brand::before {
+    content: "";
+    position: absolute;
+
+    width: 500px;
+    height: 500px;
+
+    border: 1px solid rgba(212, 175, 55, 0.25);
+    border-radius: 50%;
+
+    top: -180px;
+    left: -180px;
+}
+
+.auth-brand::after {
+    content: "";
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    border: 1px solid rgba(212, 175, 55, 0.18);
+    border-radius: 50%;
+
+    bottom: -150px;
+    right: -100px;
+}
+
+
+.brand-content {
+    max-width: 500px;
+    position: relative;
+    z-index: 2;
+}
+
+
+/* =====================================================
+   LOGO
+===================================================== */
+
+.brand-logo {
+    font-size: 52px;
+    font-weight: 700;
+    letter-spacing: 8px;
+    color: #fff;
+}
+
+.brand-logo span {
+    display: block;
+
+    font-size: 14px;
+    font-weight: 400;
+
+    letter-spacing: 8px;
+    color: #d4af37;
+
+    margin-top: 5px;
+}
+
+
+/* Garis gold */
+
+.gold-line {
+    width: 80px;
+    height: 2px;
+
+    background: #d4af37;
+
+    margin: 35px 0;
+}
+
+
+/* Judul */
+
+.brand-content h1 {
+    font-family: Georgia, serif;
+
+    font-size: 46px;
+    line-height: 1.15;
+
+    font-weight: 400;
+    letter-spacing: 1px;
+
+    margin-bottom: 25px;
+}
+
+
+/* Deskripsi */
+
+.brand-content p {
+    color: #cfcfcf;
+
+    font-size: 15px;
+    line-height: 1.8;
+
+    max-width: 430px;
+}
+
+
+/* =====================================================
+   FORM SECTION
+===================================================== */
+
+.auth-form {
+    width: 50%;
+    min-height: 100vh;
+
+    background: #f7f7f5;
+
+    color: #111;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 40px;
+}
+
+
+.register-box {
+    width: 100%;
+    max-width: 450px;
+}
+
+
+/* =====================================================
+   MOBILE LOGO
+===================================================== */
+
+.mobile-logo {
+    display: none;
+}
+
+
+/* =====================================================
+   REGISTER HEADER
+===================================================== */
+
+.register-header {
+    margin-bottom: 30px;
+}
+
+.welcome {
+    color: #a58220;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+}
+
+.register-header h2 {
+    font-family: Georgia, serif;
+
+    font-size: 42px;
+    font-weight: 400;
+
+    margin: 8px 0;
+}
+
+.register-header p {
+    color: #777;
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   INPUT
+===================================================== */
+
+.input-group {
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    display: block;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    margin-bottom: 8px;
+
+    color: #222;
+}
+
+.input-group input {
+    width: 100%;
+
+    height: 48px;
+
+    border: 1px solid #d5d5d5;
+    background: #fff;
+
+    padding: 0 15px;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #d4af37;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(212, 175, 55, 0.12);
+}
+
+.input-group input::placeholder {
+    color: #aaa;
+}
+
+
+/* =====================================================
+   PASSWORD
+===================================================== */
+
+.password-box {
+    position: relative;
+}
+
+.password-box input {
+    padding-right: 50px;
+}
+
+.show-password {
+    position: absolute;
+
+    right: 5px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 40px;
+    height: 38px;
+
+    border: none;
+    background: transparent;
+
+    cursor: pointer;
+
+    font-size: 17px;
+}
+
+
+/* =====================================================
+   TERMS
+===================================================== */
+
+.terms {
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    margin: 8px 0 22px;
+
+    font-size: 12px;
+
+    color: #666;
+
+    cursor: pointer;
+}
+
+.terms input {
+    accent-color: #b08b22;
+}
+
+
+/* =====================================================
+   REGISTER BUTTON
+===================================================== */
+
+.register-button {
+    width: 100%;
+    height: 50px;
+
+    border: none;
+
+    background: #111;
+    color: #fff;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.register-button:hover {
+    background: #d4af37;
+    color: #111;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 20px
+        rgba(0, 0, 0, 0.15);
+}
+
+.register-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* =====================================================
+   MESSAGE
+===================================================== */
+
+.register-message {
+    min-height: 20px;
+
+    text-align: center;
+
+    font-size: 13px;
+
+    margin-top: 15px;
+}
+
+
+/* =====================================================
+   LOGIN LINK
+===================================================== */
+
+.login-link {
+    text-align: center;
+
+    margin-top: 22px;
+
+    font-size: 13px;
+
+    color: #777;
+}
+
+.login-link a {
+    color: #a58220;
+
+    font-weight: 700;
+
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.register-footer {
+    text-align: center;
+
+    margin-top: 30px;
+
+    color: #999;
+}
+
+.footer-line {
+    width: 100%;
+    height: 1px;
+
+    background: #ddd;
+
+    margin-bottom: 18px;
+}
+
+.register-footer p {
+    font-size: 12px;
+
+    margin-bottom: 7px;
+}
+
+.register-footer span {
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    color: #b08b22;
+}
+
+
+/* =====================================================
+   ERROR ANIMATION
+===================================================== */
+
+.register-error {
+    animation: shake 0.4s ease;
+}
+
+@keyframes shake {
+
+    0% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-7px);
+    }
+
+    50% {
+        transform: translateX(7px);
+    }
+
+    75% {
+        transform: translateX(-7px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .auth-page {
+        flex-direction: column;
+    }
+
+    .auth-brand {
+        width: 100%;
+        min-height: 280px;
+
+        padding: 40px;
+    }
+
+    .brand-content {
+        text-align: center;
+    }
+
+    .brand-logo {
+        font-size: 38px;
+    }
+
+    .gold-line {
+        margin: 20px auto;
+    }
+
+    .brand-content h1 {
+        font-size: 32px;
+    }
+
+    .brand-content p {
+        margin: auto;
+    }
+
+    .auth-form {
+        width: 100%;
+        min-height: auto;
+
+        padding: 45px 25px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .auth-brand {
+        display: none;
+    }
+
+    .auth-form {
+        min-height: 100vh;
+
+        padding: 30px 20px;
+    }
+
+    .mobile-logo {
+        display: block;
+
+        text-align: center;
+
+        margin-bottom: 35px;
+    }
+
+    .mobile-logo h1 {
+        font-family: Georgia, serif;
+
+        font-size: 34px;
+        letter-spacing: 6px;
+
+        margin: 0;
+    }
+
+    .mobile-logo span {
+        display: block;
+
+        color: #b08b22;
+
+        font-size: 10px;
+        letter-spacing: 5px;
+
+        margin-top: 5px;
+    }
+
+    .register-header h2 {
+        font-size: 36px;
+    }
+
+    .register-header {
+        text-align: center;
+    }
+
+    .input-group {
+        margin-bottom: 16px;
+    }
+}
